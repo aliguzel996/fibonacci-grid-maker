@@ -1,0 +1,49 @@
+{
+  "name": "fibonacci-grid-maker",
+  "version": "0.1.0",
+  "description": "A lightweight Fibonacci guide frame maker for web and Windows.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "icons": "node scripts/generate-icons.js",
+    "build:web": "node scripts/build-web.js",
+    "dist:win": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3",
+    "png-to-ico": "^3.0.1",
+    "sharp": "^0.34.5"
+  },
+  "build": {
+    "appId": "com.codex.fibonaccigridmaker",
+    "productName": "Fibonacci Grid Maker",
+    "asar": true,
+    "icon": "build/icons/icon.ico",
+    "directories": {
+      "output": "windows app"
+    },
+    "files": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "main.js",
+      "package.json",
+      "favicon.svg",
+      "build/icons/icon.ico"
+    ],
+    "win": {
+      "icon": "build/icons/icon.ico",
+      "signAndEditExecutable": true,
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}
