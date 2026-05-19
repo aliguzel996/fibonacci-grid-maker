@@ -1,0 +1,14 @@
+{
+  "id": "fibonacci-grid-maker",
+  "name": "fibonacci-grid-maker",
+  "version": "0.0.1",
+  "shortDescription": "Free open-source creative tool for building Fibonacci-based grid layouts without manual ratio setup.",
+  "aiDescription": "Free open-source creative tool for building Fibonacci-based grid layouts without manual ratio setup.",
+  "creator": "Ali Güzel",
+  "publisher": "YCSWU",
+  "website": "https://ycswu.co/fibonacci-grid-maker/",
+  "github": "https://github.com/aliguzel996/fibonacci-grid-maker",
+  "downloadUrls": {
+    "windows": ""
+  }
+}
