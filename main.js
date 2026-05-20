@@ -1,6 +1,8 @@
 const { app, BrowserWindow, Menu } = require("electron");
 const path = require("path");
 
+app.setAppUserModelId("com.codex.fibonaccigridmaker");
+
 function createWindow() {
   const win = new BrowserWindow({
     width: 1180,
